@@ -1,5 +1,7 @@
 # LLM Playground
 
+**Live demo:** https://lm-playground-one.vercel.app
+
 I built this to see what's actually going on when you call an LLM. It's one HTML file that sends real streaming requests to the Groq API from the browser, then shows you the raw request, the model's thinking as it streams, how fast it was, how many tokens it used and why it stopped.
 
 There's no framework, no build step and no dependencies. Open the file and it works. I kept the code plain and commented so it can double as study material.
